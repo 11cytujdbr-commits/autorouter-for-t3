@@ -4,6 +4,10 @@ An unofficial custom frontend for T3 Code. It suggests a model and effort level 
 
 [Русская инструкция](README.ru.md)
 
+**[Download Beta 0.1.1 (Windows x64)](https://github.com/11cytujdbr-commits/autorouter-for-t3/releases/download/v0.1.1/AutoRouter-Beta-0.1.1.zip)** · [Installation](#install-on-windows-x64) · [Release notes](https://github.com/11cytujdbr-commits/autorouter-for-t3/releases/tag/v0.1.1)
+
+Requires T3 Code Desktop v0.1.17. Routing previews run locally; sending messages still uses normal provider quotas.
+
 ## See AutoRouter in action
 
 Real routing previews in the English interface. No prompt needs to be sent to see a recommendation. Available models and quota displays depend on your provider catalog.
@@ -38,6 +42,8 @@ Configure model tiers, permission mode, the economy profile, and experimental V3
 ## Privacy and feedback
 
 The routing preview runs locally, without sending your draft to a model. Sending a chat message still uses your chosen provider and its normal quota. Rating a model after a reply updates counters on this device. You can export those counters as JSON and share the file yourself; this release does not send prompts or votes to the mod developer.
+
+Want to help improve the beta? [Report a routing suggestion](https://github.com/11cytujdbr-commits/autorouter-for-t3/issues/new/choose). GitHub issues are public, so use a fictional or redacted example. Reporting is optional.
 
 ## Beta limitations
 
