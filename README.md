@@ -52,3 +52,5 @@ V3 can misjudge ambiguous follow-ups, particularly in English. A local estimate 
 ## Source and credits
 
 Based on [T3 Code](https://github.com/pingdotgg/t3code) v0.1.17. See [source and build notes](SOURCE.md), [MIT license](LICENSE) and [upstream trademark notice](TRADEMARK.md). This repository includes the text source overlay, not the full upstream tree. The release ZIP also contains the overlay's raster icons and built frontend.
+
+Thanks to T3 Tools, Inc. and the [T3 Code contributors](https://github.com/pingdotgg/t3code/graphs/contributors) for building and maintaining the original project.
