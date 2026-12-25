@@ -4,6 +4,28 @@ An unofficial custom frontend for T3 Code. It suggests a model and effort level 
 
 [Русская инструкция](README.ru.md)
 
+## See AutoRouter in action
+
+Real routing previews in the English interface. No prompt needs to be sent to see a recommendation. Available models and quota displays depend on your provider catalog.
+
+### Light tasks
+
+A simple translation receives a low-effort recommendation. Expand the explanation to see why.
+
+![AutoRouter recommends GPT-6 Luna Low for a translation, with an explanation of the routing decision.](docs/images/simple-route.png)
+
+### Complex tasks
+
+A more demanding system-design request triggers confirmation, with a recommended model and alternative options.
+
+![AutoRouter recommends GPT-6.3 Astra High for a complex request and offers stronger or more economical alternatives.](docs/images/complex-route.png)
+
+### Stay in control
+
+Configure model tiers, permission mode, the economy profile, and experimental V3 routing. Existing restrictions and confirmations remain.
+
+![AutoRouter settings showing permissions, model tiers, economy profiles and Smart routing V3.](docs/images/settings.png)
+
 ## Install on Windows x64
 
 1. You need **T3 Code Desktop v0.1.17**. On the [Releases page](../../releases), download **AutoRouter-Beta-0.1.1.zip** from Assets, not the automatically generated source archive. Extract the entire ZIP into a folder you plan to keep.
