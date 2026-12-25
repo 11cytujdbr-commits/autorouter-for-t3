@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-25",
+  "status": "research_only",
+  "sources": {
+    "plans": "https://antigravity.google/docs/plans/",
+    "models": "https://antigravity.google/docs/models/",
+    "pool": "https://antigravity.google/blog/changes-to-antigravity-plans/",
+    "pricing": "https://aistudio.google.com/docs/pricing",
+    "cloudPricing": "https://cloud.google.com/model-garden/pricing",
+    "neon": "https://artificialanalysis.ai/models/comparisons/gemini-helium-vs-gemini-4-neon",
+    "hydrogen": "https://artificialanalysis.ai/models/comparisons/gemini-helium-vs-gemini-4-hydrogen",
+    "carbon": "https://artificialanalysis.ai/models/comparisons/gemini-helium-vs-gemini-4-carbon",
+    "argon": "https://artificialanalysis.ai/models/comparisons/gemini-4-argon-vs-gemini-4-neon",
+    "agents": "https://artificialanalysis.ai/agents/coding-agents/comparisons/antigravity-cli-vs-codex"
+  },
+  "benchmarks": {
+    "general": "AA Intelligence Index v5.1.1",
+    "coding": "AA Coding Agent Index v2.1, measured native CLI harnesses; not output of T3"
+  },
+  "billing": {
+    "sharedPoolAccordingToGoogle": true,
+    "relativeTokenCostBaseline": "Gemini Helium Standard",
+    "absoluteSubscriptionAllowance": null,
+    "warning": "API prices and synthetic benchmark cost are not measured Antigravity quota percentages. Plan, capacity, task, caching, reset, and actual model availability matter."
+  },
+  "models": {
+    "gemini-helium": {
+      "officialAvailability": "all",
+      "standardRatesUsdPerMillion": {
+        "input": 1.5,
+        "cacheRead": 0.075,
+        "outputIncludingThinking": 7.5
+      },
+      "relativeTokenCostToHelium": 1,
+      "generalBenchmarks": {
+        "minimal": {
+          "intelligenceIndex": 21,
+          "apiCostPerTaskUsd": 0.15,
+          "terminalBench41Percent": 7.1,
+          "frontierCodeAA20Percent": 6.1
+        },
+        "low": {
+          "intelligenceIndex": 25,
+          "apiCostPerTaskUsd": 0.21,
+          "terminalBench41Percent": 9.6,
+          "frontierCodeAA20Percent": 9.6
+        },
+        "medium": {
+          "intelligenceIndex": 40,
+          "apiCostPerTaskUsd": 0.91,
+          "terminalBench41Percent": 39.4,
+          "frontierCodeAA20Percent": 23.8
+        },
+        "high": {
+          "intelligenceIndex": 50,
+          "apiCostPerTaskUsd": 2.25,
+          "terminalBench41Percent": 58.6,
+          "frontierCodeAA20Percent": 37.1
+        },
+        "xhigh": {
+          "intelligenceIndex": 55,
+          "apiCostPerTaskUsd": 3.8,
+          "terminalBench41Percent": 62.1,
+          "frontierCodeAA20Percent": 40.2
+        }
+      },
+      "antigravityCliBenchmarks": {
+        "low": {
+          "codingAgentIndex": 14,
+          "apiCostPerTaskUsd": 0.22,
+          "timeMinutes": 3.9,
+          "frontierCode": 9,
+          "terminalBench": 14,
+          "sweAtlasQnA": 19
+        },
+        "medium": {
+          "codingAgentIndex": 34,
+          "apiCostPerTaskUsd": 0.63,
+          "timeMinutes": 8.3,
+          "frontierCode": 24,
+          "terminalBench": 47,
+          "sweAtlasQnA": 31
+        },
+        "high": {
+          "codingAgentIndex": 47,
+          "apiCostPerTaskUsd": 1.27,
+          "timeMinutes": 13.8,
+          "frontierCode": 35,
+          "terminalBench": 60,
+          "sweAtlasQnA": 46
+        },
+        "xhigh": {
+          "codingAgentIndex": 50,
+          "apiCostPerTaskUsd": 1.72,
+          "timeMinutes": 15.7,
+          "frontierCode": 40,
+          "terminalBench": 60,
+          "sweAtlasQnA": 51
+        }
+      }
+    },
+    "gemini-4-hydrogen": {
+      "officialAvailability": "all",
+      "standardRatesUsdPerMillion": {
+        "input": 1.5,
+        "cacheRead": 0.075,
+        "outputIncludingThinking": 7.5
+      },
+      "relativeTokenCostToHelium": 1,
+      "generalBenchmarks": {
+        "low": {
+          "intelligenceIndex": 22,
+          "apiCostPerTaskUsd": 0.41,
+          "terminalBench41Percent": 6.6,
+          "frontierCodeAA20Percent": 9.3
+        },
+        "medium": {
+          "intelligenceIndex": 36,
+          "apiCostPerTaskUsd": 0.95,
+          "terminalBench41Percent": 28.8,
+          "frontierCodeAA20Percent": 31.5
+        },
+        "high": {
+          "intelligenceIndex": 47,
+          "apiCostPerTaskUsd": 2.19,
+          "terminalBench41Percent": 56.1,
+          "frontierCodeAA20Percent": 36.3
+        },
+        "xhigh": {
+          "intelligenceIndex": 51,
+          "apiCostPerTaskUsd": 3.74,
+          "terminalBench41Percent": 56.1,
+          "frontierCodeAA20Percent": 39
+        }
+      },
+      "antigravityCliBenchmarks": {
+        "high": {
+          "codingAgentIndex": 50,
+          "apiCostPerTaskUsd": 2.25,
+          "timeMinutes": 19,
+          "frontierCode": 38,
+          "terminalBench": 59,
+          "sweAtlasQnA": 55
+        },
+        "xhigh": {
+          "codingAgentIndex": 52,
+          "apiCostPerTaskUsd": 4.42,
+          "timeMinutes": 32,
+          "frontierCode": 37,
+          "terminalBench": 60,
+          "sweAtlasQnA": 60
+        }
+      }
+    },
+    "gemini-4-neon": {
+      "officialAvailability": "paid Pro/Ultra/enterprise, eligible device trials",
+      "standardRatesUsdPerMillion": {
+        "input": 3,
+        "cacheRead": 0.15,
+        "outputIncludingThinking": 15
+      },
+      "relativeTokenCostToHelium": 2,
+      "generalBenchmarks": {
+        "low": {
+          "intelligenceIndex": 39,
+          "apiCostPerTaskUsd": 1.02,
+          "terminalBench41Percent": 32.8,
+          "frontierCodeAA20Percent": 26.9
+        },
+        "medium": {
+          "intelligenceIndex": 51,
+          "apiCostPerTaskUsd": 2.18,
+          "terminalBench41Percent": 55.1,
+          "frontierCodeAA20Percent": 36.9
+        },
+        "high": {
+          "intelligenceIndex": 57,
+          "apiCostPerTaskUsd": 4.36,
+          "terminalBench41Percent": 63.6,
+          "frontierCodeAA20Percent": 43.3
+        },
+        "xhigh": {
+          "intelligenceIndex": 59,
+          "apiCostPerTaskUsd": 7.54,
+          "terminalBench41Percent": 65.2,
+          "frontierCodeAA20Percent": 44.4
+        }
+      },
+      "antigravityCliBenchmarks": {
+        "high": {
+          "codingAgentIndex": 55,
+          "apiCostPerTaskUsd": 4.1,
+          "timeMinutes": 23.3,
+          "frontierCode": 41,
+          "terminalBench": 65,
+          "sweAtlasQnA": 60
+        },
+        "xhigh": {
+          "codingAgentIndex": 59,
+          "apiCostPerTaskUsd": 6.86,
+          "timeMinutes": 30.5,
+          "frontierCode": 43,
+          "terminalBench": 66,
+          "sweAtlasQnA": 68
+        }
+      }
+    },
+    "gemini-4-carbon": {
+      "officialAvailability": "paid Pro/Ultra/enterprise, eligible device trials",
+      "standardRatesUsdPerMillion": {
+        "input": 4,
+        "cacheRead": 0.2,
+        "outputIncludingThinking": 20
+      },
+      "relativeTokenCostToHelium": 2.6666666666666665,
+      "generalBenchmarks": {
+        "low": {
+          "intelligenceIndex": 50,
+          "apiCostPerTaskUsd": 8.05,
+          "terminalBench41Percent": 62.1,
+          "frontierCodeAA20Percent": 29.6
+        },
+        "medium": {
+          "intelligenceIndex": 53,
+          "apiCostPerTaskUsd": 7.45,
+          "terminalBench41Percent": 61.6,
+          "frontierCodeAA20Percent": 39.5
+        },
+        "high": {
+          "intelligenceIndex": 55,
+          "apiCostPerTaskUsd": 8.75,
+          "terminalBench41Percent": 66.7,
+          "frontierCodeAA20Percent": 40.6
+        }
+      },
+      "antigravityCliBenchmarks": {
+        "high": {
+          "codingAgentIndex": 55,
+          "apiCostPerTaskUsd": 9.75,
+          "timeMinutes": 33.6,
+          "frontierCode": 38,
+          "terminalBench": 65,
+          "sweAtlasQnA": 64
+        }
+      }
+    },
+    "gemini-4-argon": {
+      "officialAvailability": "enterprise only",
+      "standardRatesUsdPerMillion": {
+        "input": 4,
+        "cacheRead": 0.2,
+        "outputIncludingThinking": 20
+      },
+      "relativeTokenCostToHelium": 2.6666666666666665,
+      "generalBenchmarks": null,
+      "antigravityCliBenchmarks": {
+        "high": {
+          "codingAgentIndex": 45,
+          "apiCostPerTaskUsd": 9.47,
+          "timeMinutes": 37.8,
+          "frontierCode": 25,
+          "terminalBench": 57,
+          "sweAtlasQnA": 55
+        }
+      }
+    }
+  },
+  "codexAgentBenchmarks": {
+    "gpt-6.3-astra": {
+      "low": {
+        "codingAgentIndex": 34,
+        "apiCostPerTaskUsd": 0.52,
+        "timeMinutes": 6.1,
+        "frontierCode": 26,
+        "terminalBench": 44,
+        "sweAtlasQnA": 33
+      },
+      "medium": {
+        "codingAgentIndex": 50,
+        "apiCostPerTaskUsd": 1.05,
+        "timeMinutes": 8.1,
+        "frontierCode": 40,
+        "terminalBench": 63,
+        "sweAtlasQnA": 47
+      },
+      "high": {
+        "codingAgentIndex": 54,
+        "apiCostPerTaskUsd": 2.15,
+        "timeMinutes": 10.5,
+        "frontierCode": 44,
+        "terminalBench": 67,
+        "sweAtlasQnA": 50
+      },
+      "xhigh": {
+        "codingAgentIndex": 54,
+        "apiCostPerTaskUsd": 3.35,
+        "timeMinutes": 14.4,
+        "frontierCode": 43,
+        "terminalBench": 66,
+        "sweAtlasQnA": 52
+      },
+      "max": {
+        "codingAgentIndex": 55,
+        "apiCostPerTaskUsd": 6.2,
+        "timeMinutes": 22.7,
+        "frontierCode": 45,
+        "terminalBench": 66,
+        "sweAtlasQnA": 55
+      }
+    },
+    "gpt-6.2-astra": {
+      "low": {
+        "codingAgentIndex": 36,
+        "apiCostPerTaskUsd": 0.7,
+        "timeMinutes": 7.8,
+        "frontierCode": 27,
+        "terminalBench": 44,
+        "sweAtlasQnA": 36
+      },
+      "medium": {
+        "codingAgentIndex": 49,
+        "apiCostPerTaskUsd": 1.2,
+        "timeMinutes": 11.6,
+        "frontierCode": 40,
+        "terminalBench": 54,
+        "sweAtlasQnA": 54
+      },
+      "high": {
+        "codingAgentIndex": 52,
+        "apiCostPerTaskUsd": 2.37,
+        "timeMinutes": 15.8,
+        "frontierCode": 42,
+        "terminalBench": 60,
+        "sweAtlasQnA": 55
+      },
+      "xhigh": {
+        "codingAgentIndex": 53,
+        "apiCostPerTaskUsd": 3.2,
+        "timeMinutes": 16.5,
+        "frontierCode": 43,
+        "terminalBench": 62,
+        "sweAtlasQnA": 54
+      },
+      "max": {
+        "codingAgentIndex": 53,
+        "apiCostPerTaskUsd": 5.12,
+        "timeMinutes": 25.1,
+        "frontierCode": 42,
+        "terminalBench": 64,
+        "sweAtlasQnA": 55
+      }
+    },
+    "gpt-6.2-sol": {
+      "low": {
+        "codingAgentIndex": 37,
+        "apiCostPerTaskUsd": 0.33,
+        "timeMinutes": 7.2,
+        "frontierCode": 28,
+        "terminalBench": 41,
+        "sweAtlasQnA": 42
+      },
+      "medium": {
+        "codingAgentIndex": 45,
+        "apiCostPerTaskUsd": 0.57,
+        "timeMinutes": 8.4,
+        "frontierCode": 36,
+        "terminalBench": 49,
+        "sweAtlasQnA": 50
+      },
+      "high": {
+        "codingAgentIndex": 47,
+        "apiCostPerTaskUsd": 0.76,
+        "timeMinutes": 10.6,
+        "frontierCode": 38,
+        "terminalBench": 54,
+        "sweAtlasQnA": 51
+      },
+      "xhigh": {
+        "codingAgentIndex": 50,
+        "apiCostPerTaskUsd": 0.9,
+        "timeMinutes": 12.6,
+        "frontierCode": 40,
+        "terminalBench": 58,
+        "sweAtlasQnA": 51
+      },
+      "max": {
+        "codingAgentIndex": 49,
+        "apiCostPerTaskUsd": 1.22,
+        "timeMinutes": 17.5,
+        "frontierCode": 42,
+        "terminalBench": 58,
+        "sweAtlasQnA": 46
+      }
+    },
+    "gpt-6.1-sol": {
+      "max": {
+        "codingAgentIndex": 52,
+        "apiCostPerTaskUsd": 1.51,
+        "timeMinutes": 21.9,
+        "frontierCode": 42,
+        "terminalBench": 54,
+        "sweAtlasQnA": 60
+      }
+    },
+    "gpt-6.1-terra": {
+      "max": {
+        "codingAgentIndex": 49,
+        "apiCostPerTaskUsd": 1.53,
+        "timeMinutes": 28.1,
+        "frontierCode": 41,
+        "terminalBench": 51,
+        "sweAtlasQnA": 54
+      }
+    },
+    "gpt-6-astra": {
+      "max": {
+        "codingAgentIndex": 53,
+        "apiCostPerTaskUsd": 7.63,
+        "timeMinutes": 26,
+        "frontierCode": 43,
+        "terminalBench": 58,
+        "sweAtlasQnA": 59
+      }
+    },
+    "gpt-6-luna": {
+      "max": {
+        "codingAgentIndex": 26,
+        "apiCostPerTaskUsd": 0.19,
+        "timeMinutes": 23.5,
+        "frontierCode": 24,
+        "terminalBench": 15,
+        "sweAtlasQnA": 38
+      }
+    }
+  }
+}

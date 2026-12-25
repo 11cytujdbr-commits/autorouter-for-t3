@@ -1,0 +1,8 @@
+# Source overlay — AutoRouter Beta — tester package 0.1.1
+
+Base: https://github.com/pingdotgg/t3code at commit 7d83e0cad934e53da313b1e4e410695d9706669d (v0.1.17).
+The source-overlay folder contains changed/new files at their original repository-relative paths. Copy these over a fresh checkout of that exact commit. No upstream installer, git history, credentials, personal configs, model providers or dependency cache is included. The frozen classifier weights are included; lab training sets and experimental holdouts are not. Parity tests that refer to classifier-lab require that separate lab dataset and are not standalone in this archive.
+
+Use the upstream pinned development prerequisites and locked dependencies. From apps/web run the repository's Vite+ build command with T3CODE_WEB_SOURCEMAP=false and VITE_AUTOROUTER_PUBLIC_BETA=1 (PowerShell example: set both environment variables, then run vp build --outDir <absolute-empty-output-folder> with the installed repository CLI). For reproducible packaging exclude .well-known, .vite, and soundbox output directories; preserve all runtime assets and third-party-licenses.json. This source overlay matches the build in this candidate ZIP; dependency resolution must use upstream's lockfile.
+
+Original upstream code is MIT. LICENSE and TRADEMARK.md are included unchanged. The new name and mark identify the unofficial frontend, not the upstream desktop client.

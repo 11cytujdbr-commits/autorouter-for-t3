@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-25",
+  "status": "research_only_not_used_by_router",
+  "sources": {
+    "officialUsage": "https://learn.chatgpt.com/docs/pricing#included-usage",
+    "officialCredits": "https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business",
+    "officialAstra": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "astraTerra": "https://artificialanalysis.ai/models/comparisons/gpt-6-3-astra-vs-gpt-6-1-terra",
+    "solTerra": "https://artificialanalysis.ai/models/comparisons/gpt-6-2-sol-vs-gpt-6-1-terra",
+    "terraLuna": "https://artificialanalysis.ai/models/comparisons/gpt-6-1-terra-vs-gpt-6-luna",
+    "heliumSol": "https://artificialanalysis.ai/models/comparisons/gemini-helium-vs-gpt-6-2-sol",
+    "googleQuota": "https://antigravity.google/docs/plans/",
+    "googleSharedPool": "https://antigravity.google/blog/changes-to-antigravity-plans/",
+    "openCodeAuth": "https://opencode.ai/docs/providers/"
+  },
+  "benchmarkVersion": "Artificial Analysis Intelligence Index v5.1.1",
+  "includedUsageBasis": "Estimated local Codex messages per five-hour window for Plus and Standard Business at Standard speed; not a fixed message limit or cost per request.",
+  "costPriorMethod": "sqrt(17*180)/sqrt(low*high), relative to GPT-6.2 Sol; heuristic from published range, not measured per-task quota. Do not mix with API dollar costs.",
+  "effortCosts": "AA API cost per benchmark task is not included subscription usage. Use as indicative effort/quality tradeoff only; no direct conversion.",
+  "models": {
+    "gpt-6.3-astra": {
+      "includedLocalMessages5h": [
+        18,
+        150
+      ],
+      "relativeQuotaPrior": 1.06,
+      "standardCreditRatesPerMillion": {
+        "input": 200,
+        "cachedInput": 10,
+        "output": 1000
+      },
+      "effortBenchmarks": {
+        "low": {
+          "intelligenceIndex": 39,
+          "apiCostPerBenchmarkTaskUsd": 0.41,
+          "terminalBench41Percent": 48.5,
+          "frontierCodeAA20Percent": 23.3
+        },
+        "medium": {
+          "intelligenceIndex": 54,
+          "apiCostPerBenchmarkTaskUsd": 1.2,
+          "terminalBench41Percent": 60.6,
+          "frontierCodeAA20Percent": 44.8
+        },
+        "high": {
+          "intelligenceIndex": 58,
+          "apiCostPerBenchmarkTaskUsd": 2.39,
+          "terminalBench41Percent": 64.1,
+          "frontierCodeAA20Percent": 45
+        },
+        "xhigh": {
+          "intelligenceIndex": 59,
+          "apiCostPerBenchmarkTaskUsd": 3.38,
+          "terminalBench41Percent": 66.7,
+          "frontierCodeAA20Percent": 44.6
+        },
+        "max": {
+          "intelligenceIndex": 61,
+          "apiCostPerBenchmarkTaskUsd": 8.71,
+          "terminalBench41Percent": 66.2,
+          "frontierCodeAA20Percent": 48.4
+        },
+        "persistent": {
+          "intelligenceIndex": 61,
+          "apiCostPerBenchmarkTaskUsd": 30.53,
+          "terminalBench41Percent": 63.6,
+          "frontierCodeAA20Percent": 48.1
+        }
+      }
+    },
+    "gpt-6.2-astra": {
+      "includedLocalMessages5h": [
+        6,
+        50
+      ],
+      "relativeQuotaPrior": 3.19,
+      "standardCreditRatesPerMillion": {
+        "input": 200,
+        "cachedInput": 10,
+        "output": 1000
+      },
+      "effortBenchmarks": null
+    },
+    "gpt-6.2-sol": {
+      "includedLocalMessages5h": [
+        17,
+        180
+      ],
+      "relativeQuotaPrior": 1,
+      "standardCreditRatesPerMillion": {
+        "input": 50,
+        "cachedInput": 2.5,
+        "output": 250
+      },
+      "effortBenchmarks": {
+        "low": {
+          "intelligenceIndex": 36,
+          "apiCostPerBenchmarkTaskUsd": 0.22,
+          "terminalBench41Percent": 37.9,
+          "frontierCodeAA20Percent": 31.4
+        },
+        "medium": {
+          "intelligenceIndex": 48,
+          "apiCostPerBenchmarkTaskUsd": 0.47,
+          "terminalBench41Percent": 53.5,
+          "frontierCodeAA20Percent": 41.4
+        },
+        "high": {
+          "intelligenceIndex": 51,
+          "apiCostPerBenchmarkTaskUsd": 0.65,
+          "terminalBench41Percent": 58.1,
+          "frontierCodeAA20Percent": 40.2
+        },
+        "xhigh": {
+          "intelligenceIndex": 52,
+          "apiCostPerBenchmarkTaskUsd": 0.73,
+          "terminalBench41Percent": 55.1,
+          "frontierCodeAA20Percent": 42.8
+        },
+        "max": {
+          "intelligenceIndex": 54,
+          "apiCostPerBenchmarkTaskUsd": 1.14,
+          "terminalBench41Percent": 60.1,
+          "frontierCodeAA20Percent": 44.4
+        }
+      }
+    },
+    "gpt-6-astra": {
+      "includedLocalMessages5h": [
+        5,
+        45
+      ],
+      "relativeQuotaPrior": 3.69,
+      "standardCreditRatesPerMillion": {
+        "input": 250,
+        "cachedInput": 25,
+        "output": 1250
+      },
+      "effortBenchmarks": null
+    },
+    "gpt-6.1-sol": {
+      "includedLocalMessages5h": [
+        15,
+        160
+      ],
+      "relativeQuotaPrior": 1.13,
+      "standardCreditRatesPerMillion": {
+        "input": 50,
+        "cachedInput": 2.5,
+        "output": 250
+      },
+      "effortBenchmarks": null
+    },
+    "gpt-6.1-terra": {
+      "includedLocalMessages5h": [
+        35,
+        285
+      ],
+      "relativeQuotaPrior": 0.55,
+      "standardCreditRatesPerMillion": {
+        "input": 25,
+        "cachedInput": 1.25,
+        "output": 125
+      },
+      "effortBenchmarks": {
+        "low": {
+          "intelligenceIndex": 25,
+          "apiCostPerBenchmarkTaskUsd": 0.0783,
+          "terminalBench41Percent": 15.2,
+          "frontierCodeAA20Percent": 24.5
+        },
+        "medium": {
+          "intelligenceIndex": 34,
+          "apiCostPerBenchmarkTaskUsd": 0.2,
+          "terminalBench41Percent": 31.8,
+          "frontierCodeAA20Percent": 34.5
+        },
+        "high": {
+          "intelligenceIndex": 38,
+          "apiCostPerBenchmarkTaskUsd": 0.31,
+          "terminalBench41Percent": 42.9,
+          "frontierCodeAA20Percent": 37.5
+        },
+        "xhigh": {
+          "intelligenceIndex": 41,
+          "apiCostPerBenchmarkTaskUsd": 0.46,
+          "terminalBench41Percent": 46.5,
+          "frontierCodeAA20Percent": 36.9
+        },
+        "max": {
+          "intelligenceIndex": 47,
+          "apiCostPerBenchmarkTaskUsd": 1.08,
+          "terminalBench41Percent": 56.6,
+          "frontierCodeAA20Percent": 42.1
+        },
+        "non-reasoning": {
+          "intelligenceIndex": 28,
+          "apiCostPerBenchmarkTaskUsd": 0.27,
+          "terminalBench41Percent": 26.8,
+          "frontierCodeAA20Percent": 33.4
+        }
+      }
+    },
+    "gpt-6-sol": {
+      "includedLocalMessages5h": [
+        15,
+        150
+      ],
+      "relativeQuotaPrior": 1.17,
+      "standardCreditRatesPerMillion": {
+        "input": 50,
+        "cachedInput": 5,
+        "output": 250
+      },
+      "effortBenchmarks": null
+    },
+    "gpt-6-luna": {
+      "includedLocalMessages5h": [
+        350,
+        3000
+      ],
+      "relativeQuotaPrior": 0.05,
+      "standardCreditRatesPerMillion": {
+        "input": 2.5,
+        "cachedInput": 0.25,
+        "output": 12.5
+      },
+      "effortBenchmarks": {
+        "low": {
+          "intelligenceIndex": 9,
+          "apiCostPerBenchmarkTaskUsd": 0.0048,
+          "terminalBench41Percent": 0,
+          "frontierCodeAA20Percent": 2.2
+        },
+        "medium": {
+          "intelligenceIndex": 16,
+          "apiCostPerBenchmarkTaskUsd": 0.0524,
+          "terminalBench41Percent": 2.5,
+          "frontierCodeAA20Percent": 12.8
+        },
+        "high": {
+          "intelligenceIndex": 19,
+          "apiCostPerBenchmarkTaskUsd": 0.11,
+          "terminalBench41Percent": 5.1,
+          "frontierCodeAA20Percent": 18.6
+        },
+        "xhigh": {
+          "intelligenceIndex": 21,
+          "apiCostPerBenchmarkTaskUsd": 0.16,
+          "terminalBench41Percent": 8.1,
+          "frontierCodeAA20Percent": 18.4
+        },
+        "max": {
+          "intelligenceIndex": 24,
+          "apiCostPerBenchmarkTaskUsd": 0.27,
+          "terminalBench41Percent": 12.6,
+          "frontierCodeAA20Percent": 25.2
+        },
+        "non-reasoning": {
+          "intelligenceIndex": 9,
+          "apiCostPerBenchmarkTaskUsd": 0.16,
+          "terminalBench41Percent": 1.5,
+          "frontierCodeAA20Percent": 1.6
+        }
+      }
+    },
+    "gpt-5.6-sol": {
+      "includedLocalMessages5h": null,
+      "relativeQuotaPrior": null,
+      "standardCreditRatesPerMillion": {
+        "input": 125,
+        "cachedInput": 12.5,
+        "output": 750
+      },
+      "effortBenchmarks": null
+    },
+    "gpt-5.6-terra": {
+      "includedLocalMessages5h": null,
+      "relativeQuotaPrior": null,
+      "standardCreditRatesPerMillion": {
+        "input": 50,
+        "cachedInput": 5,
+        "output": 300
+      },
+      "effortBenchmarks": null
+    },
+    "gpt-5.6-luna": {
+      "includedLocalMessages5h": null,
+      "relativeQuotaPrior": null,
+      "standardCreditRatesPerMillion": {
+        "input": 5,
+        "cachedInput": 0.5,
+        "output": 30
+      },
+      "effortBenchmarks": null
+    },
+    "gemini-helium": {
+      "includedLocalMessages5h": null,
+      "relativeQuotaPrior": null,
+      "standardCreditRatesPerMillion": null,
+      "effortBenchmarks": {
+        "minimal": {
+          "intelligenceIndex": 21,
+          "apiCostPerBenchmarkTaskUsd": 0.15,
+          "terminalBench41Percent": 7.1,
+          "frontierCodeAA20Percent": 6.1
+        },
+        "low": {
+          "intelligenceIndex": 25,
+          "apiCostPerBenchmarkTaskUsd": 0.21,
+          "terminalBench41Percent": 9.6,
+          "frontierCodeAA20Percent": 9.6
+        },
+        "medium": {
+          "intelligenceIndex": 40,
+          "apiCostPerBenchmarkTaskUsd": 0.91,
+          "terminalBench41Percent": 39.4,
+          "frontierCodeAA20Percent": 23.8
+        },
+        "high": {
+          "intelligenceIndex": 50,
+          "apiCostPerBenchmarkTaskUsd": 2.25,
+          "terminalBench41Percent": 58.6,
+          "frontierCodeAA20Percent": 37.1
+        },
+        "xhigh": {
+          "intelligenceIndex": 55,
+          "apiCostPerBenchmarkTaskUsd": 3.8,
+          "terminalBench41Percent": 62.1,
+          "frontierCodeAA20Percent": 40.2
+        }
+      }
+    }
+  }
+}
